@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="weather.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    
+    <div class="main-frame">
+        <div class="container">
+                <input type="text" id="city-input" placeholder="Enter city name">
+                <button id="city-input-btn" onclick="weatherFn($('#city-input').val())">Get Weather</button>
+                <div id="weather-info" class="weather-info">
+                    <h2 id="city-name" class="city-name"></h2>
+                    <p id="date"></p>
+                    <!-- <img id="weather-icon" src="" alt="Weather Icon"> -->
+                    <p id="temperature" class="degree"></p>
+                    <p id="description" class="info"></p>
+                    <p id="wind-speed" class="info"></p>
+                    <p id="humidity" class="info"></p>
+                    <p id="clouds" class="info"></p>
+                    <p id="pressure" class="info"></p>
+                    <p id="visibility" class="info"></p>
+                </div>
+	</div>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<script src="https://momentjs.com/downloads/moment.min.js"></script>
+	<script src="weather.js"></script>
+    </div>
+    <div class="header-bar">
+        <img class="infinity-icon" src="infinity.png" alt="">
+        <h1 class="header-title">Weather</h1>
+        <h3 class="pages-title">Pages  |</h3>
+        <a class="pages" href="index.html">main</a>
+        <a class="pages" href="music.html" style="margin-left: 30%;">music</a>
+        <a class="pages" href="food.html" style="margin-left: 38%;">food</a>
+        <a class="pages" href="#about-us" style="margin-left: 46%;">about us</a>
+        <a class="account-button" href="login.html"><img class="account-image" src="account.png"></a>
+    </div>
+    <div class="about-us" id="about-us">
+        <button class="communication-button" onclick="window.location.href='https://desktop.telegram.org/'">
+            <i id="telegram-icon" class="fa-brands fa-telegram fa-4x"></i></button>
+        <button class="communication-button" onclick="window.location.href='https://web.whatsapp.com/'">
+            <i id="whatsapp-icon" class="fa-brands fa-whatsapp fa-4x"></i></button>
+        <button class="communication-button" onclick="window.location.href='https://youtube.com/'">
+            <i id="youtube-icon" class="fa-brands fa-youtube fa-4x"></i></button>
+        <button class="communication-button" onclick="window.location.href='https://instagram.com/'">
+            <i id="instagram-icon" class="fa-brands fa-instagram fa-4x"></i></button>
+        <img class="infinity-end" src="infinity.png" alt="">
+    </div>
+    <button id="topButton" onclick="scrollToTop()">Top</button>
+    <script src="script.js"></script>
+</body>
+</html>

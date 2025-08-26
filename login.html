@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+        
+</head>
+<body>
+
+    <div class="login-frame">
+        <table>
+            <form action="index.html">
+                <tr><td><label class="login_label" for="name">Nick Name</label></td></tr>
+                <tr><td><input class="input" type="text" id="name" placeholder="Type your name"></td></tr>
+                <tr><td><label class="login_label" for="family">Last Name</label></td></tr>
+                <tr><td><input class="input" type="text" id="family" placeholder="Type your family"></td></tr>
+                <tr><td><label class="login_label" for="age">Birth Date</label></td></tr>
+                <tr><td><input class="input" type="date" id="age" placeholder="Type your age"></td></tr>
+                <tr><td><label class="login_label" for="email">Email</label></td></tr>
+                <tr><td><input class="input" type="email" id="email" placeholder="Type your email"></td></tr>
+                <tr><td><label class="login_label" for="email">Password</label></td></tr>
+                <tr><td><input class="input" type="password" id="password" placeholder="Type your password"></td></tr>
+                <tr><td><label class="login_label">Gender</label></td></tr>
+                
+                <!-- <tr><td><select class="input">
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Prefer not to say">Prefer not to say</option>
+                </select></td></tr> -->
+                <tr><td><div class="radio-container">
+                    
+                    <label class="glass-radio">
+                    <input type="radio" name="glass"/>
+                    <span class="checkmark"></span>
+                    </label>
+                    <label class="glass-radio-text">Male</label>
+
+                    <label class="glass-radio">
+                    <input type="radio" name="glass" />
+                    <span class="checkmark"></span>
+                    </label>
+                    <label class="glass-radio-text">Female</label>
+
+                    
+                    <label class="glass-radio">
+                    <input type="radio" name="glass" />
+                    <span class="checkmark"></span>
+                    </label>
+                    <label class="glass-radio-text">Prefer not to say</label>
+                </div></td></tr>
+                <!-- <tr><td><label class="login_label">Occupation</label>
+                <tr><td><select class="input">
+                    <option class="option" value="apple">Apple</option>
+                    <option class="option" value="banana">Banana</option>
+                    <option class="option" value="cherry">Cherry</option>
+                    <option class="option" value="date">Date</option>
+                </select></td></tr> -->
+                <tr><td><label class="login_label">Address</label></td></tr>
+                <tr><td><textarea class="glass-textarea" placeholder="Enter your home address here..."></textarea></td></tr>
+
+                <tr><td><button class="button" type="submit" onclick="alert('Welcome to our restaurant')">Submit</button></td></tr>
+            </form>
+        </table>
+    </div>
+    <div class="login-bar">
+        <img class="infinity-icon" src="infinity.png" alt="">
+        <h1 class="header-title">Login</h1>
+        
+    </div>    
+</body>
+</html>

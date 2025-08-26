@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music</title>
+    <link rel="stylesheet" href="music.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="main-frame-music"></div>
+    <div class="header-bar">
+        <img class="infinity-icon" src="images/infinity.png" alt="">
+        <h1 class="header-title" style="margin-left: 43%;">Music</h1>
+        <h3 class="pages-title">Pages  |</h3>
+        <a class="pages" href="main.html">main</a>
+        <a class="pages" href="weather.html" style="margin-left: 29%;">weather</a>
+        <a class="pages" href="food.html" style="margin-left: 36%;">food</a>
+        <a class="account-button" href="Login.html"><img class="account-image" src="images/account.png"></a>
+    </div>
+    
+    <div class="about-us" id="about-us">
+        <button class="communication-button" onclick="window.location.href='https://desktop.telegram.org/'">
+            <i id="telegram-icon" class="fa-brands fa-telegram fa-4x"></i></button>
+        <button class="communication-button" onclick="window.location.href='https://web.whatsapp.com/'">
+            <i id="whatsapp-icon" class="fa-brands fa-whatsapp fa-4x"></i></button>
+        <button class="communication-button" onclick="window.location.href='https://youtube.com/'">
+            <i id="youtube-icon" class="fa-brands fa-youtube fa-4x"></i></button>
+        <button class="communication-button" onclick="window.location.href='https://instagram.com/'">
+            <i id="instagram-icon" class="fa-brands fa-instagram fa-4x"></i></button>
+        <img class="infinity-end" src="infinity.png" alt="">
+
+    </div>
+    <label>
+        <input class="bar-input" type="checkbox">
+        <div class="glass-bar">
+            <button class="music-button" type="submit" style="margin-right: 137px;">
+                <img class="music-image" src="">
+            </button>
+            <button class="music-button" type="submit" style="padding-left: 10px; padding-right: 15px;">
+                <img class="music-image" src="next.png" style="transform: rotate(180Deg);">
+            </button>
+
+            <button id="play-button" class="music-button" type="submit" style="padding-left: 15px; padding-right: 15px;">
+                <img class="music-image" id="play" src="play.png">
+            </button>
+            <button class="music-button" type="submit" style="padding-left: 10px;">
+                <img class="music-image" src="next.png">
+            </button>
+            <button class="like-button" id="like-button" style="margin-left: 137px;">
+                <img class="music-image" id="like" src="like.png">
+            </button>
+            <script src="music.js"></script>
+        </div>
+        
+    </label>
+    <button id="topButton" onclick="scrollToTop()">Top</button>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+@font-face {
+    font-family: "COMIC";
+    src: url("COMIC.TTF") format("TTF");
+}
+
+
+.header-bar{
+    width: 1475px;
+    height: 100px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    margin-left: 10px;
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    border-radius: 50px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    backdrop-filter: blur(5px); /* Frosted glass effect */
+    -webkit-backdrop-filter: blur(5px); /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Optional border */
+    text-align: left;
+    position: fixed;
+    top: 0;
+    }
+
+.main-frame {
+    width: 1380px;
+    height: 1400px;
+    padding: 50px;
+    margin-top: 105px;
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    border-radius: 60px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    backdrop-filter: blur(5px); /* Frosted glass effect */
+    -webkit-backdrop-filter: blur(5px); /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Optional border */
+    display: inline-block;
+    font-family: Arial, sans-serif;
+    text-align: left;
+    }
+
+#city-input {
+    font-family: Comic Sans MS;
+    width: 420px;
+    height: 40px;
+    margin: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50px;
+    padding: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    /* display: table-cell; */
+    justify-content: center;
+    align-items: center;
+    color: #505050;
+    text-align: center;
+    transition: transform 0.4s ease-in-out;
+    outline: #606060;
+    }
+
+#city-input::placeholder{
+    color: rgba(51, 51, 51, 0.6);
+}
+
+#city-input:hover {
+        transform: scale(1.1);
+        background: rgba(255, 255, 255, 0.3);
+        box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
+    }
+    
+#city-input-btn {
+    font-family: Comic Sans MS;
+    padding: 15px 20px;
+    font-size: large;
+    font-weight: 500;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+#city-input-btn:hover {
+    background: rgba(2, 74, 33, 0.3);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+    color: #00301590;
+    border-color: #00572656;
+    transform: scale(1.1);
+}
+
+.info {
+    font-family: Comic Sans MS;
+    margin-left: 20%;
+    width: 18%;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+    backdrop-filter: blur(5px); /* Blur effect */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Border for definition */
+    border-radius: 50px;
+    color: #fff;
+    font-size: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.city-name {
+    font-family: Comic Sans MS;
+    width: 18%;
+    margin-top: 1%;
+    margin-left: 15%;
+    color: #fff;
+    font-size: 2.5rem;
+}
+
+.degree {
+    font-family: Comic Sans MS;
+    width: 18%;
+    margin-top: 1%;
+    margin-left: 5%;
+    color: #fff;
+    font-size: 6rem;
+}
